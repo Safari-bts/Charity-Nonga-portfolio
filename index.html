@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('cn-theme'); } catch (e) {}
+            var theme = saved === 'dark' || saved === 'light'
+                ? saved
+                : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+            document.documentElement.dataset.theme = theme;
+        }());
+    </script>
+    <title>Charity Nonga | Accounting &amp; Finance Student</title>
+    <meta name="description" content="Charity Nonga is a first-year BSc Accounting and Finance student at Ardhi University, Tanzania. Learning financial reporting, bookkeeping and spreadsheets, and open to opportunities to grow.">
+    <meta name="keywords" content="Charity Nonga, Accounting and Finance, Ardhi University, Tanzania, student portfolio">
+    <meta name="author" content="Charity Nonga">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Charity Nonga | Accounting &amp; Finance Student">
+    <meta property="og:description" content="First-year BSc Accounting and Finance student at Ardhi University, Tanzania.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Charity Nonga | Accounting &amp; Finance Student">
+    <meta name="twitter:description" content="First-year BSc Accounting and Finance student at Ardhi University, Tanzania.">
+    <meta name="twitter:image" content="assets/images/og-image.jpg">
+    <meta name="theme-color" content="#0b1230" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f5f7ff" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/profile.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Charity Nonga",
+        "email": "mailto:charitynonga9@gmail.com",
+        "telephone": "+255755576486",
+        "knowsLanguage": ["English", "Swahili"],
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Ardhi University" },
+            { "@type": "HighSchool", "name": "Ahmes Secondary School" }
+        ],
+        "sameAs": ["https://www.linkedin.com/in/charity-nonga-23a765418/"]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="backdrop" aria-hidden="true">
+        <span class="blob blob-sky"></span>
+        <span class="blob blob-peri"></span>
+        <span class="blob blob-lav"></span>
+        <span class="blob blob-rose"></span>
+        <span class="grain"></span>
+    </div>
+
+    <!-- SVG icon sprite -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a11 11 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.3 20.7l4.4-1.1A8.8 8.8 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.2 8.3c.3-.6.6-.6.9-.6h.6c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.4 1.8 2.4 2.3.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .6-.3 1.4-1 1.7-.7.4-1.9.4-3.4-.3a8.7 8.7 0 0 1-3.6-3.6c-.6-1.2-.6-2.4-.1-3.1Z" fill="currentColor"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7.8 10.2v6.3M7.8 7.4v.1M11.3 16.5v-6.3M11.3 12.8c0-1.6 1-2.7 2.4-2.7s2.4.9 2.4 2.8v3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5 2.5 9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11v4.3c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11M21.5 9v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2 2 0 0 1 6 3.5h13v15H6a2 2 0 0 0-2 2v-15Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4 20.5a2 2 0 0 1 2-2h13v2H6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5Z" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 6.5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6l-4.5 3.5v-3.5H7a3 3 0 0 1-3-3v-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+        <symbol id="i-report" viewBox="0 0 24 24"><path d="M6 3.5h8.5L19 8v12.5H6v-17Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 17v-3M12 17v-5.5M15 17v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-ledger" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 9h17M3.5 14.5h17M9.5 4v16" stroke="currentColor" stroke-width="1.7"/></symbol>
+        <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8M12 13c0-4 2.6-6.6 7-6.6 0 4.2-2.7 6.6-7 6.6ZM12 15.5c0-3.4-2.2-5.6-6-5.6 0 3.6 2.3 5.6 6 5.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.9 6.9 7.5 7.5-4.6.6-6.9 2.9-7.5 7.5-.6-4.6-2.9-6.9-7.5-7.5 4.6-.6 6.9-2.9 7.5-7.5Z" fill="currentColor"/></symbol>
+    </svg>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="logo" aria-label="Charity Nonga, home">
+                <span class="logo-mark">CN</span>
+                <span class="logo-text">Charity <em>Nonga</em></span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#focus" class="nav-link">Focus</a>
+                <a href="#languages" class="nav-link">Languages</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+                    <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+                    <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+                </button>
+                <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <svg class="icon"><use href="#i-menu"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+        <nav class="mobile-menu-panel" aria-label="Mobile navigation">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#education" class="mobile-link">Education</a>
+            <a href="#focus" class="mobile-link">Focus</a>
+            <a href="#languages" class="mobile-link">Languages</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+    </div>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow fade-up"><svg class="icon"><use href="#i-spark"/></svg> Hello, I'm</p>
+                    <h1 class="hero-title fade-up" style="--d:.1s">Charity <span class="script">Nonga</span></h1>
+                    <p class="hero-typing fade-up" style="--d:.2s">
+                        <span class="lead">I'm a</span>
+                        <span class="typed" id="typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span>
+                        <span class="sr-only">first-year Accounting &amp; Finance student</span>
+                    </p>
+                    <p class="hero-intro fade-up" style="--d:.3s">
+                        Studying for a BSc in Accounting and Finance at Ardhi University, Tanzania,
+                        and building a strong, careful foundation for a career in finance.
+                    </p>
+                    <div class="hero-cta fade-up" style="--d:.4s">
+                        <a href="#contact" class="btn btn-primary">Get in touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+                        <a href="#about" class="btn btn-ghost">About me</a>
+                    </div>
+                    <ul class="hero-socials fade-up" style="--d:.5s" aria-label="Contact links">
+                        <li><a href="mailto:charitynonga9@gmail.com" aria-label="Email Charity"><svg class="icon"><use href="#i-mail"/></svg></a></li>
+                        <li><a href="https://wa.me/255755576486" target="_blank" rel="noopener" aria-label="WhatsApp Charity"><svg class="icon"><use href="#i-whatsapp"/></svg></a></li>
+                        <li><a href="https://www.linkedin.com/in/charity-nonga-23a765418/" target="_blank" rel="noopener" aria-label="Charity on LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a></li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual fade-up" style="--d:.2s">
+                    <div class="portrait">
+                        <span class="portrait-ring" aria-hidden="true"></span>
+                        <span class="portrait-halo" aria-hidden="true"></span>
+                        <img src="assets/images/profile.jpg" alt="Charity Nonga smiling outdoors, wearing sunglasses and a navy top" width="600" height="600">
+                        <span class="sparkle s1" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+                        <span class="sparkle s2" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+                        <span class="sparkle s3" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg></span>
+                    </div>
+                    <div class="float-badge badge-uni glass">
+                        <span class="badge-icon"><svg class="icon"><use href="#i-cap"/></svg></span>
+                        <span><strong>Ardhi University</strong><small>BSc Accounting &amp; Finance</small></span>
+                    </div>
+                    <div class="float-badge badge-lang glass">
+                        <span class="badge-icon rose"><svg class="icon"><use href="#i-globe"/></svg></span>
+                        <span><strong>English &amp; Swahili</strong><small>Languages</small></span>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+        </section>
+
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="kicker">About me</span>
+                    <h2 class="section-title">Careful with numbers, <em>warm with people</em></h2>
+                </header>
+                <div class="about-grid">
+                    <div class="about-copy glass reveal">
+                        <p>
+                            Hi, I'm Charity, a first-year student of Accounting and Finance at Ardhi University in Tanzania.
+                            I chose this field because I like order, clarity and the way good financial records help people
+                            and organisations make better decisions.
+                        </p>
+                        <p>
+                            Before university I completed A-level at Ahmes Secondary School, studying History, Geography and
+                            English Language. Those subjects taught me to read closely, think about context and write clearly,
+                            habits I'm now bringing into my accounting studies.
+                        </p>
+                        <p>
+                            I'm at the start of my journey and eager to learn: from lecturers, from classmates and from
+                            professionals in the field. I'd love to connect with people in accounting and finance and hear
+                            about opportunities to grow.
+                        </p>
+                    </div>
+                    <aside class="about-facts reveal" style="--d:.1s" aria-label="Quick facts">
+                        <div class="fact glass">
+                            <span class="fact-icon"><svg class="icon"><use href="#i-cap"/></svg></span>
+                            <div><small>Currently studying</small><strong>BSc Accounting &amp; Finance</strong></div>
+                        </div>
+                        <div class="fact glass">
+                            <span class="fact-icon"><svg class="icon"><use href="#i-book"/></svg></span>
+                            <div><small>University</small><strong>Ardhi University, 1st year</strong></div>
+                        </div>
+                        <div class="fact glass">
+                            <span class="fact-icon"><svg class="icon"><use href="#i-pin"/></svg></span>
+                            <div><small>Country</small><strong>Tanzania</strong></div>
+                        </div>
+                        <div class="fact glass">
+                            <span class="fact-icon rose"><svg class="icon"><use href="#i-chat"/></svg></span>
+                            <div><small>Speaks</small><strong>English &amp; Swahili</strong></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section" id="education">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="kicker">Education</span>
+                    <h2 class="section-title">My learning <em>journey</em></h2>
+                </header>
+                <ol class="timeline">
+                    <li class="tl-item reveal">
+                        <span class="tl-dot" aria-hidden="true"></span>
+                        <article class="tl-card glass">
+                            <div class="tl-top">
+                                <span class="tl-date">2025 – Present</span>
+                                <span class="tl-tag">Current</span>
+                            </div>
+                            <h3>BSc in Accounting and Finance</h3>
+                            <p class="tl-org"><svg class="icon"><use href="#i-cap"/></svg> Ardhi University</p>
+                            <p>First year of a degree in accounting and finance, building the foundations of how financial information is recorded, reported and used.</p>
+                        </article>
+                    </li>
+                    <li class="tl-item reveal" style="--d:.1s">
+                        <span class="tl-dot" aria-hidden="true"></span>
+                        <article class="tl-card glass">
+                            <div class="tl-top">
+                                <span class="tl-date">2023 – 2025</span>
+                                <span class="tl-tag soft">A-level</span>
+                            </div>
+                            <h3>Advanced Level, HGL combination</h3>
+                            <p class="tl-org"><svg class="icon"><use href="#i-book"/></svg> Ahmes Secondary School</p>
+                            <p>History, Geography and English Language.</p>
+                            <ul class="chips" aria-label="Subjects">
+                                <li>History</li><li>Geography</li><li>English Language</li>
+                            </ul>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Focus -->
+        <section class="section" id="focus">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="kicker">Focus</span>
+                    <h2 class="section-title">What I'm <em>working towards</em></h2>
+                    <p class="section-sub">Areas I'm learning about as a first-year student and want to grow in.</p>
+                </header>
+                <div class="focus-grid">
+                    <article class="focus-card glass reveal">
+                        <span class="focus-icon"><svg class="icon"><use href="#i-report"/></svg></span>
+                        <h3>Financial reporting</h3>
+                        <p>Understanding how financial statements are put together and what they tell us about an organisation.</p>
+                    </article>
+                    <article class="focus-card glass reveal" style="--d:.08s">
+                        <span class="focus-icon peri"><svg class="icon"><use href="#i-ledger"/></svg></span>
+                        <h3>Bookkeeping</h3>
+                        <p>Learning the habits of accurate, well-organised record keeping that good accounting is built on.</p>
+                    </article>
+                    <article class="focus-card glass reveal" style="--d:.16s">
+                        <span class="focus-icon lav"><svg class="icon"><use href="#i-grid"/></svg></span>
+                        <h3>Spreadsheets &amp; Excel</h3>
+                        <p>Getting more confident with spreadsheets as an everyday tool for organising and analysing numbers.</p>
+                    </article>
+                    <article class="focus-card glass reveal" style="--d:.24s">
+                        <span class="focus-icon rose"><svg class="icon"><use href="#i-sprout"/></svg></span>
+                        <h3>Growing professionally</h3>
+                        <p>Open to mentorship, internships and attachments where I can learn from people already in the field.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages -->
+        <section class="section" id="languages">
+            <div class="container">
+                <header class="section-head reveal">
+                    <span class="kicker">Languages</span>
+                    <h2 class="section-title">I speak <em>two languages</em></h2>
+                </header>
+                <div class="lang-grid">
+                    <article class="lang-card glass reveal">
+                        <span class="lang-glyph" aria-hidden="true">En</span>
+                        <div>
+                            <h3>English</h3>
+                            <p>The language of my university studies, and one of my A-level subjects.</p>
+                        </div>
+                    </article>
+                    <article class="lang-card glass reveal" style="--d:.1s">
+                        <span class="lang-glyph rose" aria-hidden="true">Sw</span>
+                        <div>
+                            <h3>Swahili</h3>
+                            <p>Kiswahili, Tanzania's national language.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-panel glass reveal">
+                    <header class="section-head center">
+                        <span class="kicker">Contact</span>
+                        <h2 class="section-title">Let's <em>connect</em></h2>
+                        <p class="section-sub">Whether it's a question, an opportunity or just to say hello, I'd be glad to hear from you.</p>
+                    </header>
+                    <div class="contact-grid">
+                        <a class="contact-card" href="mailto:charitynonga9@gmail.com">
+                            <span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">charitynonga9<wbr>@gmail.com</span>
+                        </a>
+                        <a class="contact-card" href="tel:+255755576486">
+                            <span class="contact-icon peri"><svg class="icon"><use href="#i-phone"/></svg></span>
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">0755 576 486</span>
+                        </a>
+                        <a class="contact-card" href="https://wa.me/255755576486" target="_blank" rel="noopener">
+                            <span class="contact-icon lav"><svg class="icon"><use href="#i-whatsapp"/></svg></span>
+                            <span class="contact-label">WhatsApp</span>
+                            <span class="contact-value">Message me</span>
+                        </a>
+                        <a class="contact-card" href="https://www.linkedin.com/in/charity-nonga-23a765418/" target="_blank" rel="noopener">
+                            <span class="contact-icon rose"><svg class="icon"><use href="#i-linkedin"/></svg></span>
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">Charity Nonga</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#home" class="logo small"><span class="logo-mark">CN</span><span class="logo-text">Charity <em>Nonga</em></span></a>
+            <p>&copy; <span id="year">2026</span> Charity Nonga · Accounting &amp; Finance student, Ardhi University</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top icon-btn" id="backToTop" type="button" aria-label="Back to top">
+        <svg class="icon"><use href="#i-up"/></svg>
+    </button>
+
+    <script src="scripts/main.js" defer></script>
+</body>
+</html>
