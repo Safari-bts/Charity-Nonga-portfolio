@@ -307,6 +307,7 @@ button { font: inherit; color: inherit; }
     min-height: calc(100svh - var(--nav-h));
     display: flex; align-items: center;
     padding: 3rem 0 5rem;
+    overflow-x: clip;
 }
 .hero-grid {
     display: grid;
