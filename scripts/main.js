@@ -96,10 +96,9 @@
     /* ---------- Typing animation ---------- */
     var typed = document.getElementById('typed');
     var phrases = [
-        'first-year Accounting & Finance student',
+        'second-year Accounting & Finance student',
         'future finance professional',
-        'detail-minded learner',
-        'bilingual communicator'
+        'detail-minded learner'
     ];
     if (typed) {
         if (reduceMotion) {
